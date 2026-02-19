@@ -1,0 +1,127 @@
+/*
+body{
+    margin:0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* HEADER */
+.header{
+    display:flex;
+    align-items:center;
+    height:40px;
+}
+
+.header h2{
+    padding-left:150px;
+    color:rgb(41,41,169);
+}
+
+.header ul{
+    list-style:none;
+    margin-left:auto;
+    padding-right:20px;
+}
+
+.header ul li{
+    display:inline-block;
+    padding-right:30px;
+}
+
+.header ul li a{
+    text-decoration:none;
+    color:black;
+}
+
+.header button{
+    width:100px;
+    margin-right:10%;
+}
+
+/* HERO */
+.menu{
+    background-image:url("../images/yoga.jpg");
+    background-size:cover;
+    background-position:center;
+    height:80vh;
+    position:relative;
+}
+
+.upper{
+    width:500px;
+    background:rgba(255,255,255,0.6);
+    padding:20px;
+    text-align:center;
+    position:absolute;
+    top:50%;
+    left:50%;
+    transform:translate(-50%,-50%);
+}
+
+/* CONTENT */
+.content{
+    text-align:center;
+    color:rgb(60,60,173);
+}
+
+.content span{
+    border:2px solid purple;
+    padding:6px 12px;
+    display:inline-block;
+    margin:5px;
+}
+
+/* MIDDLE HALF BOX */
+.middle{
+    background:rgba(119,207,241,0.5);
+    width:40%;
+    margin:40px auto;
+    text-align:center;
+    padding:40px;
+}
+
+/* HOW IT WORKS */
+.float{
+    text-align:center;
+}
+
+.float div{
+    width:15%;
+    height:150px;
+    background:rgba(119,207,241,0.5);
+    float:left;
+    margin:20px;
+    padding-top:60px;
+}
+
+/* FOOTER */
+.socialmediaicons{
+    background:#1e1d1d;
+    color:white;
+    text-align:center;
+    padding:30px;
+}
+
+.footer{
+    background:black;
+    color:white;
+    text-align:center;
+    padding:10px;
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+    .upper{
+        width:90%;
+    }
+    .middle{
+        width:90%;
+    }
+    .float div{
+        width:80%;
+        float:none;
+        margin:10px auto;
+    }
+}
+
+
+/*
